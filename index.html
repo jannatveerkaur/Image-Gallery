@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gallery-header">
+    <h1>Image Gallery</h1>
+
+    <input
+        type="text"
+        placeholder="Search by category"
+        onkeyup="searchImages(this.value)"
+    >
+
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('city')">City</button>
+        <button onclick="filterImages('animals')">Animals</button>
+        <button onclick="filterImages('food')">Food</button>
+        <button onclick="filterImages('people')">People</button>
+        <button onclick="filterImages('travel')">Travel</button>
+    </div>
+</div>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/1018/600/400" class="image nature" onclick="openLightbox(0)">
+    <img src="https://picsum.photos/id/1020/600/400" class="image nature" onclick="openLightbox(1)">
+    <img src="https://picsum.photos/id/1015/600/400" class="image nature" onclick="openLightbox(2)">
+
+    <img src="https://picsum.photos/id/1011/600/400" class="image city" onclick="openLightbox(3)">
+    <img src="https://picsum.photos/id/1031/600/400" class="image city" onclick="openLightbox(4)">
+    <img src="https://picsum.photos/id/1043/600/400" class="image city" onclick="openLightbox(5)">
+
+    <img src="https://picsum.photos/id/1025/600/400" class="image animals" onclick="openLightbox(6)">
+    <img src="https://picsum.photos/id/237/600/400" class="image animals" onclick="openLightbox(7)">
+    <img src="https://picsum.photos/id/1074/600/400" class="image animals" onclick="openLightbox(8)">
+
+    <img src="https://picsum.photos/id/1080/600/400" class="image food" onclick="openLightbox(9)">
+    <img src="https://picsum.photos/id/1081/600/400" class="image food" onclick="openLightbox(10)">
+    <img src="https://picsum.photos/id/1082/600/400" class="image food" onclick="openLightbox(11)">
+
+    <img src="https://picsum.photos/id/1005/600/400" class="image people" onclick="openLightbox(12)">
+    <img src="https://picsum.photos/id/1006/600/400" class="image people" onclick="openLightbox(13)">
+    <img src="https://picsum.photos/id/1009/600/400" class="image people" onclick="openLightbox(14)">
+
+    <img src="https://picsum.photos/id/1056/600/400" class="image travel" onclick="openLightbox(15)">
+    <img src="https://picsum.photos/id/1050/600/400" class="image travel" onclick="openLightbox(16)">
+    <img src="https://picsum.photos/id/1069/600/400" class="image travel" onclick="openLightbox(17)">
+</div>
+
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
